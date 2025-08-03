@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>动词打字游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>⌨️ 动词打字游戏</h1>
+            <div class="game-stats">
+                <span>关卡: <span id="level">1</span></span>
+                <span>金币: <span id="game-coins">0</span></span>
+                <span>连对: <span id="streak">0</span></span>
+                <span>时间: <span id="timer">00:00</span></span>
+            </div>
+        </header>
+
+        <div class="question-area">
+            <h2 id="question-title">请写出动词的过去式</h2>
+            <div class="verb-display">
+                <span id="base-verb">go</span>
+            </div>
+            
+            <div class="input-group" id="input-container">
+                <!-- 动态生成输入框 -->
+            </div>
+            
+            <div class="button-group">
+                <button class="submit-btn" onclick="checkAnswer()">提交答案</button>
+                <button class="submit-btn" onclick="skipQuestion()" style="background: #6c757d;">跳过</button>
+            </div>
+            
+            <div id="feedback" class="feedback" style="display: none;"></div>
+        </div>
+
+        <div class="progress-area">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+            <p>第<span id="current-level">1</span>关 - 进度: <span id="question-count">0</span>/10</p>
+        </div>
+
+        <button class="back-btn" onclick="goHome()">返回主菜单</button>
+    </div>
+
+    <script src="vocab.js"></script>
+    <script src="typing-game.js"></script>
+</body>
+</html>

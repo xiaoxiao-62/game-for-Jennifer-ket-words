@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>儿童英语不规则动词学习游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 儿童英语不规则动词学习游戏</h1>
+            <p>专为10岁儿童设计的KET不规则动词学习游戏</p>
+        </header>
+
+        <div class="game-selection">
+            <div class="game-card" onclick="startTypingGame()">
+                <div class="game-icon">⌨️</div>
+                <h3>动词打字游戏</h3>
+                <p>通过闯关答题练习不规则动词</p>
+                <button class="start-btn">开始游戏</button>
+            </div>
+
+            <div class="game-card" id="shooting-game-card">
+                <div class="game-icon">✈️</div>
+                <h3>动词打飞机游戏</h3>
+                <p>需要20枚金币解锁</p>
+                <button class="start-btn" id="shooting-btn" disabled>🔒 未解锁</button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">金币:</span>
+                <span class="stat-value" id="coins">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">苹果:</span>
+                <span class="stat-value" id="apples">0</span>
+            </div>
+        </div>
+
+        <div class="features">
+            <h3>🎮 游戏特色</h3>
+            <ul>
+                <li>🎯 三大关卡系统，逐步提升难度</li>
+                <li>🏆 智能奖励机制，答对获得金币</li>
+                <li>👁️ 护眼设计，定时提醒休息</li>
+                <li>🧠 错题强化，提高学习效率</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="vocab.js"></script>
+    <script src="game-manager.js"></script>
+</body>
+</html>
